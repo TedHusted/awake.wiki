@@ -35,7 +35,7 @@ Brent kept in touch with friends from RIT. The group had spread out to different
 
 Brent was a life logger known to post updates from his phone at all hours of the night. 
 
-One of Brent's parents passed a year ago. She was an only child. Brent has one sibling, also unmarried. The other parent has been out of the picture since the boys were very young.
+One of Brent's parents passed a year ago. She was an only child. Brent has one sibling, also unmarried. The other parent has been out of the picture since the offspring were very young.
 
 He kept in touch with friends from RIT. They’d take international vacations together: Japan, Germany, Rio de Jiro. Brent didn’t date much=, but he played his share of multi-player video games.
 
