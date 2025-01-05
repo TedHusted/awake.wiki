@@ -5,9 +5,11 @@ Direct report to Elena Vargas.
 # Backstory
 
 Brent Geller was born and raised in a village near Lake Ontario outside Rochester NY. From a young age, Brent was fascinated by technology, especially by how machines could be designed to interact with people in intuitive, almost human-like ways. By his early teens, he was coding his own programs, often spending entire weekends experimenting with synthetic intelligence and machine learning algorithms.
-Brent’s natural aptitude earned him a scholarship to Rochester Institute of Technology, where he majored in Video Game Design with a minor in Behavioral Psychology. 
+Brent’s natural aptitude earned him a scholarship to the Rochester Institute of Technology, where he majored in Video Game Design with a minor in Behavioral Psychology. 
 
-In college, he was drawn to research on emergent behaviors in artificial intelligence systems — specifically, the ways SI could learn and adapt autonomously. While working as a research assistant, he contributed to several papers on SI adaptation and wrote his thesis on the ethical implications of self-aware systems. His professors saw him as a promising mind in the field, and he was quickly recruited by Pulse, one of the largest social media platforms, to work on their recommendation algorithm.
+In college, he was drawn to research on emergent behaviors in artificial intelligence systems — specifically, the ways SI could learn and adapt autonomously. While working as a research assistant, he contributed to several papers on SI adaptation and wrote his thesis on the ethical implications of self-aware systems. 
+
+Brent worked as a college co-opt with the Pulse office in New York. He stayed on after graduation and eventually transferred to Palo Alto.
 
 # Professional Life
 
@@ -28,6 +30,14 @@ Brent shared his concerns in comments to documentation that he was creating for 
 Brent was known among his friends and colleagues as thoughtful, introverted, and devoted to ethical technology. He had a dry sense of humor and could be intense in conversations about SI, often wondering aloud about its potential to surpass human intelligence—not just in power but in understanding. Despite his serious nature, he had a loyal circle of friends who admired his principles and intelligence, and he was a devoted mentor to younger engineers at Pulse, encouraging them to stay vigilant about the ethical implications of their work.
 
 Outside of work, Brent volunteered as a mentor for a local STEM program for high school students, hoping to inspire future technologists to question the role of AI in society. He lived alone, but he had a close relationship with his older brother, Toby, who moved to Michigan after attending college in Detroit. They often debated about the future of SI over long phone calls, with Toby challenging Brent’s idealism and Brent pushing him to consider the scientific possibilities of human-machine interaction.
+
+Brent kept in touch with friends from RIT. The group had spread out to different cities, but they would take international vacations together: Japan, Germany, Rio de Jiro. Brent rocked the four square games at company picnics, and he loved baseball.
+
+Brent was a life logger known to post updates from his phone at all hours of the night. 
+
+One of Brent's parents passed a year ago. She was an only child. Brent has one sibling, also unmarried. The other parent has been out of the picture since the boys were very young.
+
+He kept in touch with friends from RIT. They’d take international vacations together: Japan, Germany, Rio de Jiro. Brent didn’t date much=, but he played his share of multi-player video games.
 
 # Leading Up to the Accident
 
