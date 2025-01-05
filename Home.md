@@ -3,7 +3,27 @@ Elena Vargas doesn’t know what to think. Everyone is wowed by the latest chang
 
 # Backstories
 
-* <Elena Vargas>
+* [[Elena Vargas]]
 
-* <Tessa Harper>
+* [[Tessa Harper]]
+
+* [[Adrian Cho]]
+
+* [[Brent Geller]]
+
+* [[Noah Harper]]
+
+* [[Agents Lena Park and Ben Tate]]
+
+* [[Gillian "Jill" Kreuk]]
+
+
+
+
+
+
+
+
+
+
 
