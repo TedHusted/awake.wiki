@@ -1,10 +1,10 @@
-Dr. Gillian (“Jill”) Kreuk, Senior Analyst, Synthetic Cognition Research Unit (ACRU), Office of SI Standards and Accountability (OSSA). 
+Dr. Gillian (“Jill”) Kreuk, Senior Analyst, Synthetic Cognition Research Unit (SCRU), Office of SI Standards and Accountability (OSSA). 
 
 Her focus is inter-agency, cross-domain analysis using SI applications, such as investigating UAP sightings, healthcare efficacy, and environmental monitoring.
 
 # Backstory
 
-Gillian Chen grew up in a suburb of Redmond Washington, where her parents worked as developers for Microsoft. In high school, she became fascinated with understanding intelligence itself — what separated human thought from machine calculations, and whether consciousness could ever be replicated. 
+Gillian Chen grew up in a suburb of Redmond Washington, where her parents worked as developers for Microsoft. She's third generation Chinese on both sides. In high school, she became fascinated with understanding intelligence itself — what separated human thought from machine calculations, and whether consciousness could ever be replicated. 
 
 After earning a double degree in Cognitive Neuroscience and Computer Science at MIT, Jill pursued a doctorate focusing on artificial intelligence ethics, specifically the emergence of machine self-awareness. Her groundbreaking research on neural network anomalies — unexpected behaviors in AI systems that mimicked introspection — caught the attention of OSSA. 
 
