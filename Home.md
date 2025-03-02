@@ -46,6 +46,12 @@ Elena Vargas doesn’t know what to think. Everyone is wowed by the latest chang
 
 * [[Gillian "Jill" Kreuk]]
 
+# Background 
+
+* [[Vanir]]
+
+* [[Atrium]]
+
 
 
 
