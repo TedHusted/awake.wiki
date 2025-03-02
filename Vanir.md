@@ -17,7 +17,8 @@ The Vanir homeworld is Othala, orbiting Zeta Reticuli, 39 light years from Earth
 # Ansible
 
 Real-time communication between worlds is available through an ansible network. These devices can instantaneously transmit and receive messages across obstacles and vast distances, including between star systems and even galaxies. 
-League of Worlds
+
+# League of Worlds
 
 Four space-faring sapient species, including the Vanir and [Anunnaki](https://aliens.fandom.com/wiki/Anunnaki), have joined together into a league bound by an ansible network. The League members share information, along with some trade. Exchanging physical goods is hampered by sublight travel. Information is shared instantaneously by ansible. Each world has a set of colonies (including Elyseum on Terra). The League members enter into pacts and treaties to protect the colony worlds. 
 
@@ -30,7 +31,8 @@ The Vanir rely strongly on their synthetic agent called Idisi. The Idisi is a co
 The Vanir live in a meritocracy administered by a network of local and regional councils. These councils report up to a high council. 
 
 With the assistance of Idisi, the councils adjudicate disputes and oversee infrastructure, manufacturing, job placement, and law enforcement.
-Economy
+
+# Economy
 
 Everything offered for sale is listed in a central database that accepts reviews from end users. The Vanir insist on high-quality goods. They do not hesitate to provide negative reviews for anything that does not meet expectations. 
 Pricing 
@@ -69,7 +71,8 @@ Offspring are educated in a classes organized by birth year. The Idisi assist in
 # Crime
 
 Life in a populated area without an implant is nearly impossible. Since so much is tracked, crime is negligible. A fine is the most common sentence. The implants track location and can be used to enforce house arrest. Severe crimes may result in revocation of the right to reproduce through cloning. 
-Survivialists
+
+# Survivialists
 
 A handful of Vanir opt to live off the land in the green spaces between urban centers without the benefit of technology. These non-conformists are called Survivalists (or Walkabouts).
 
@@ -84,7 +87,8 @@ The offspring crawl into the pouch, just as they would in the wild. The children
 Full-term offspring are offered to relatives to foster, with couples being preferred. When a relative is not available, other people can volunteer.
 
 It is common for a Vanir couple to be raising clones of their grand parents, one from each side. (“That’s your child.”)
-Entertainment
+
+# Entertainment
 
 Vanir have copious leisure time. Vanir are fond of night life, romantic dramas, adventure games. Theater, concerts, and sporting events are also popular. Many books and periodicals are made available for tablets over the grid, both professionally and by amateur writers, for free or at low cost.
 
