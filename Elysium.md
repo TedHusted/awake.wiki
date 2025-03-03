@@ -2,14 +2,15 @@ Thousands of year ago, Terra was visited by a reptilian race called the [[Anunna
 
 # Astrium
 
-They stripped Terra of all of its [[Astrium]], a mineral that can be used to power inter-stellar spacecraft as well as weaponry.
+The Anunnaki stripped Terra of all of its [[Astrium]], a mineral that can be used to power inter-stellar spacecraft as well as weaponry.
 
-Terrans were genetically uplifted by the reptilian race Anunnake to replace broken mining equipment with slave labor. Uplift is the process of elevating an animal species to full sapience. 
+Terrans were genetically uplifted to replace broken mining equipment with slave labor. Uplift is the process of elevating an animal species to full sapience. 
 
 With the Astrium depleted, the Anunnake started to mine less valuable minerals like gold.
-Anunnake/Vanir Truce
 
-The [[Vanir]] abhor slavery. They interceded and included Terra in a truce to protect it from exploitation. Since the mining operations have become less profitable, the Anunnake agreed and left the planet.
+# Anunnake/Vanir Truce
+
+The [[Vanir]] abhor slavery.They interceded and included Terra in a truce to protect the planet from exploitation. Since the mining operations have become less profitable, the Anunnaki agreed and left the planet.
 
 The Vanir are now waiting for Terrans to meet three criteria. The Vanir will then reveal themselves publicly and ask if the planet is ready to join the League of Worlds as the fifth race.
 
@@ -33,13 +34,11 @@ As Terrans began to explore Antartica, additional counter-measures were added to
 
 In the Awake universe, the Vanir are the Roswell aliens. The crash resulted in an arrangement with the US government, codified in a highly classified documented labeled ETR-1947. The Vanir have similar pacts with other nations.
 
-The Vanir have been waiting for Terrans to meet three criteria, then the Vanir will reveal themselves and ask if the planet is ready to join the League of Worlds as the fifth race.
-
 Some extraterrestrial races are aggressive and greedy for resources. The pact calls for the Vanir to protect Terra from other races and to keep their presence hidden from humankind. 
 
 # Hybrids
 
-Lack of genetic diversity among the Vanir have led to genetic deterioration. Degradations occur when making a copy of a copy instead of copying the original body. The Vanir became a dying race.
+Lack of genetic diversity among the Vanir have led to genetic deterioration. Degradations occur when making a copy of a copy instead of copying the original body. The Vanir were a dying race.
 
 Scientists at the Elysium colony discovered that procreation between two Vanir is possible by using Terran-Vanir hybrids. 
 
