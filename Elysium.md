@@ -1,4 +1,4 @@
-Thousands of year ago, Terra was visited by a reptilian race called the [[Anunnake]]. 
+Thousands of year ago, Terra was visited by a reptilian race called the [[Anunnaki]]. 
 
 # Astrium
 
