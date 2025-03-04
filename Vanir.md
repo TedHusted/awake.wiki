@@ -110,12 +110,16 @@ A fantasy league pits different worlds and races against each other. The league�
 
 ## Philosophy
 
-The original Vanir philosophy is called Kol-Ut-Shan, a Vanir belief that beauty, growth, progress, all result from a union of the unlike. 
+The original Vanir philosophy is called Kolutshan, a Vanir belief that beauty, growth, progress, all result from a union of the unlike. 
 
- Kol-Ut-Shan teaches that we must learn to respect our similarities and delight in our essential differences. 
+Kolutshan teaches that we must learn to respect our similarities and delight in our essential differences. 
 
-“The glory of creation is in its infinite diversity.  At least two different notes must be present to create concord or discord. Meaning and Beaty are created by the ways our differences combine.”
+“The glory of creation is in its infinite diversity. At least two different notes must be present to create concord or discord. Meaning and Beaty are created by the ways our differences combine.”
 
-The symbol of Kol-Ut-Shan is a circle and triangle that intersect on a gemstone in the center of the symbol. As the union of words and music creates song, or the union of marriage creates children, the circle, triangle, and stone combine to create unity.
+The symbol of KolutShan is a circle and triangle that intersect on a gemstone in the center of the symbol. As the union of words and music creates song, or the union of marriage creates children, the circle, triangle, and stone combine to create unity.
 
-The Vanir prize logic as a means of solving problems and resolving disputes. Kol-Ut-Shan helps the Vanir find beauty in the application of logic.
+The Vanir prize logic as a means of solving problems and resolving disputes. Kolutshan helps the Vanir find beauty in the application of logic.
+
+## Household Pets
+
+Many Vanir enjoy owning pets. Several species native to Othella are kept. Reptiles and lizards are common favorites. Very few wild animals live in the green spaces. By domesticating pets, Vanir feel they are keeping a part of their heritage alive. Species with longer lifespans tend to be preferred. Some Othellan lizards can live to be 200.
