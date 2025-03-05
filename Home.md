@@ -2,19 +2,15 @@ Elena Vargas doesn’t know what to think. Everyone is wowed by the latest chang
 
 # Cast of Characters
 
-**Elena Vargas** is the Director of User Experience for Pulse, a social media platform. She is married to Tessa Harper, an interactive game designer. **Brent Geller** is Elena’s lead developer at Pulse.
+**Elena Vargas** is the Director of User Experience for Pulse, a social media platform. She is married to **Tessa Harper**, an interactive game designer. **Brent Geller** is Elena’s lead developer at Pulse. **Adrian Cho** is the CTO for Pulse. 
 
-**Noah Harper** is Tessa’s brother and one of analysts that work on the President’s Daily Briefing. 
+**Noah Harper** is Tessa’s brother and one of analysts that work on the President’s Daily Briefing. **Carla Mitchell** is an analyst who oversees Social Media intelligence for the FBI.
 
-**Adrian Cho** is the CTO for Pulse. 
-
-**Carla Mitchell** is a FBI analyst who oversees Social Media intelligence for the FBI.
-
-**Nexus** is the SI used to compile the President’s Daily Brief by reviewing summaries created by other agency SI Assistants, such as Titan.
+**Nexus** is the SI used to compile the President’s Daily Brief by reviewing summaries created by other agency SI Assistants, such as **Titan**.
 
 **Dr. Sophia Marquez** is the Deputy Director of OSSA. She leads the PDB training session.
 
-**Agents Lena Park and Ben Tate** are investigators for the NTSB. Their supervisor is Jamie Callahan.
+**Agents Lena Park and Ben Tate** are investigators for the NTSB. Their supervisor is **Jamie Callahan**.
 
 **Crius, Phoebe, Iapetus** are members of the Elyseum Council.
 
@@ -32,26 +28,44 @@ Elena Vargas doesn’t know what to think. Everyone is wowed by the latest chang
 
 # Backstories
 
+* [[Brent Geller]]
+
 * [[Elena Vargas]]
 
 * [[Tessa Harper]]
 
 * [[Adrian Cho]]
 
-* [[Brent Geller]]
-
 * [[Noah Harper]]
 
-* [[Agents Lena Park and Ben Tate]]
+* [[Dr. Sophia Marquez]]
 
 * [[Gillian "Jill" Kreuk]]
 
+* [[Agents Lena Park and Ben Tate]]
+
+* [[General Ri Sun‐hyuk]]
+
+* [[Kang Ji‐woo]]
+
+* [[Choi Hyun‐seok]]
+
+
 # Background 
+
+* [[Pulse Social Media]]
 
 * [[Vanir]]
 
-* [[Astrium]]
+* [[Elysium]]
 
+* [[Meks (Omnibots)]]
+
+* [[Anunnaki]]
+
+* [[Ansible]]
+
+* [[Astrium]]
 
 
 
