@@ -55,6 +55,10 @@ Elena Vargas doesn’t know what to think. Everyone is wowed by the latest chang
 
 * [[Pulse Social Media]]
 
+* [[Synthetic Intelligence Agents]]
+
+* [[Idisi]]
+
 * [[Vanir]]
 
 * [[Elysium]]
