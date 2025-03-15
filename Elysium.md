@@ -16,6 +16,8 @@ The Vanir are now waiting for Terrans to meet three criteria. The Vanir will the
 
 # Infrastructure
 
+Main Article [[Colony Infrastructure]]
+
 The colony population is now being held at 24,000 people. Vanir have an average life span of a thousand years. Twenty-four births are allowed each year. The 24 all move through school together. Dating other birth years is common and encouraged.
 
 The core of the colony infrastructure is the fleet of transport pods that brought the Vanir to Terra. The ship is a hexagon, two kilometers across, made up of 19 smaller hexagon pods.
