@@ -10,13 +10,13 @@ With the Astrium depleted, the Anunnake started to mine less valuable minerals l
 
 # Anunnake/Vanir Truce
 
-The [[Vanir]] abhor slavery.They interceded and included Terra in a truce to protect the planet from exploitation. Since the mining operations have become less profitable, the Anunnaki agreed and left the planet.
+The [[Vanir]] abhor slavery. They interceded and included Terra in a trade agreement to protect the planet from exploitation. Since the mining operations have become less profitable, the Anunnaki agreed and left the planet.
 
 The Vanir are now waiting for Terrans to meet three criteria. The Vanir will then reveal themselves publicly and ask if the planet is ready to join the League of Worlds as the fifth race.
 
 # Infrastructure
 
-The colony population is now being held at 24,000 people. Vanir have an average life span of 1,000 years. Twenty-four births are allowed each year. The 24 all move through school together. Dating other birth years is common and encouraged.
+The colony population is now being held at 24,000 people. Vanir have an average life span of a thousand years. Twenty-four births are allowed each year. The 24 all move through school together. Dating other birth years is common and encouraged.
 
 The core of the colony infrastructure is the fleet of transport pods that brought the Vanir to Terra. The ship is a hexagon, two kilometers across, made up of 19 smaller hexagon pods.
 
@@ -48,11 +48,11 @@ The biological material needed to create hybrids is now a major export of the co
 
 Under this approach, parents come in threes: mother, father, and the hybrid birth mother, who usually acts as a nanny. 
 
-The Elysium Vanir agreed to discontinue cloning completely in favor of reproducing through hybrids. The last of the Elysium clones has now ascended.  
+The Elysium colonists agreed to discontinue cloning completely in favor of reproducing through hybrids. The last of the Elysium clones has now ascended.  
 
 # Terran Influences
 
-Terra is the only colony world inhabited by a sapient species. Many Terran information-based artifacts are relayed by ansible and distributed to League worlds. 
+Terra is the only League colony world inhabited by a indigenous sapient species. Many Terran information-based artifacts are relayed by ansible and distributed to League worlds. 
 
 # Entertainment
 
