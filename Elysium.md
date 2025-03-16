@@ -20,15 +20,15 @@ Main Article [[Colony Infrastructure]]
 
 The colony population is now being held at 24,000 people. Vanir have an average life span of a thousand years. Twenty-four births are allowed each year. The 24 all move through school together. Dating other birth years is common and encouraged.
 
-The core of the colony infrastructure is the fleet of transport pods that brought the Vanir to Terra. The ship is a hexagon, two kilometers across, made up of 19 smaller hexagon pods.
+The core of the colony infrastructure is the modular transport ship that brought the Vanir to Terra. The ship is a hexagon, two kilometers across, made up of 19 smaller hexagon pods. An automated supply pod accompanied the ship carrying additional reactor fuel and other goods.
 
-When the pods arrived, they water-landed in the Pacific Ocean off the coast of South America. The final pod did not land successfully. The supply pod was suppose to remain in orbit, but it was co-opted as the final pod. The supply pod landed successfully. 
+When the ship arrived, the pods separated and water-landed in the Pacific Ocean off the coast of South America. The final pod did not land successfully. The supply pod was suppose to remain in orbit, but it was co-opted as the final pod. The supply pod landed successfully. 
 
-Genetic material for all of the colonists was kept on the supply ship. Clones for the 1264 Vanir that perished were integrated back into the population over time. The incident was relayed to the homeworld by ansible and a new supply ship was sent. 
+Genetic material for all of the colonists was kept on the supply pod. Clones for the 1264 Vanir that perished were integrated back into the population over time. The incident was relayed to the homeworld by ansible and a new supply ship was sent. 
 
 After navigating to Antartica, the pods assembled together on the glacial plateau above the subglacial Lake Vostok on an elevated platform. 
 
-Over time, as Terrans progressed technologically, the colony moved under the ice shelf to prevent detection. The subglacial lake provides a thermal sink and natural barrier against radar scans. As the colony moved underground, hydrogen fuel cells replaced solar power. 
+Over time, as Terrans progressed technologically, the colony moved under the ice shelf to prevent detection. The subglacial lake provides a thermal sink and natural barrier against radar scans. The colony's essential infrastructure is powered by the ship's original fusion reactors. Supplemental needs are powered by hydrogen fuels cells and geothermal. 
 
 As Terrans began to explore Antartica, additional counter-measures were added to prevent detection, including seismic masking, structural camouflage, and thermal cloaking.
 
