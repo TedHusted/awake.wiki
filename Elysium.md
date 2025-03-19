@@ -22,9 +22,9 @@ The colony population is now being held at 24,000 people. Vanir have an average 
 
 The core of the colony infrastructure is the modular transport ship that brought the Vanir to Terra. The ship is a hexagon, two kilometers across, made up of 19 smaller hexagon pods. An automated supply pod accompanied the ship carrying additional reactor fuel and other goods.
 
-When the ship arrived, the pods separated and water-landed in the Pacific Ocean off the coast of South America. The final pod did not land successfully. The supply pod was suppose to remain in orbit, but it was co-opted as the final pod. The supply pod landed successfully. 
+When the ship arrived, the pods separated and water-landed in the Pacific Ocean off the coast of South America. The mission command pod did not land successfully. The supply pod was suppose to remain in orbit, but it was co-opted as a replacement pod. The supply pod landed successfully. 
 
-Genetic material for all of the colonists was kept on the supply pod. Clones for the 1264 Vanir that perished were integrated back into the population over time. The incident was relayed to the homeworld by ansible and a new supply ship was sent. 
+Genetic material for all of the colonists was kept on the supply pod. Clones for the six Vanir that ascended were integrated back into the population over time. The incident was relayed to the homeworld by ansible and a new supply ship was sent. 
 
 After navigating to Antartica, the pods assembled together on the glacial plateau above the subglacial Lake Vostok on an elevated platform. 
 
