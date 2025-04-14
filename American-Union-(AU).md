@@ -21,8 +21,8 @@ In 2048, representatives from 46 former U.S. states met in Denver to draft a coo
 ## Continental Expansion (2065–2075)
 
 In the wake of the AU’s success and growing global instability, Canada and Mexico began formal negotiations to join the Union. Driven by shared economic interests, rising environmental concerns, and a desire for regional security integration, both countries signed Accession Treaties in 2068.
-	•	Canada became a full AU member in 2069, transforming its provinces into sovereign republics within the AU framework while maintaining bilingual governance and indigenous representation protections.
-	•	Mexico followed suit in 2071, restructuring its federal system to align with AU protocols, with significant investment in regional infrastructure and anti-corruption reforms supported by AU development grants.
+* Canada became a full AU member in 2069, transforming its provinces into sovereign republics within the AU framework while maintaining bilingual governance and indigenous representation protections.
+* Mexico followed suit in 2071, restructuring its federal system to align with AU protocols, with significant investment in regional infrastructure and anti-corruption reforms supported by AU development grants.
 
 This marked the AU’s transition from a post-American alliance into a continental union, encompassing the entirety of North America.
 
@@ -45,7 +45,7 @@ Canada and Mexico each maintain cultural and legal opt-outs on certain policies,
 
 The AU uses a shared digital currency called the Union Credit (UC), introduced in 2054 and widely adopted by Canada and Mexico by 2075. The Continental Common Market (CCM) guarantees the free movement of goods, services, capital, and labor across AU republic borders.
 
-Economic integration has led to major investments in green energy, high-speed maglev transit, and AI-regulated agricultural corridors stretching from Manitoba to Oaxaca. Regional development banks help close wealth gaps, especially in rural and post-industrial zones.
+Economic integration has led to major investments in green energy, high-speed maglev transit, and SI-regulated agricultural corridors stretching from Manitoba to Oaxaca. Regional development banks help close wealth gaps, especially in rural and post-industrial zones.
 
 ⸻
 
