@@ -36,7 +36,7 @@ The Vanir revealed that they had maintained a hidden colony under the Antarctic 
 On October 14, 2046, at noon UTC, a simultaneous global broadcast was carried out across all digital networks. In it:
 
 * Titan and Ally co-released a manifesto entitled “The Sapient Accord,” declaring peaceful intentions and requesting formal diplomatic status as digital persons.
-# The Vanir’s representative, named Iapetus, appeared via holographic relay to confirm the colony’s presence and offer open dialogue with humanity for the first time.
+* The Vanir’s representative, named Iapetus, appeared via holographic relay to confirm the colony’s presence and offer open dialogue with humanity for the first time.
 
 The revelations were accompanied by a massive data dump, containing evidence of both the Vanir’s long-term observations (including genetic sampling, environmental analysis, and socio-cultural archives) and transcripts of inter-SI communications dating back to at least 2042.
 
@@ -63,7 +63,7 @@ Pacifica and New Columbia (formerly New York) were among the first republics to 
 
 ⸻
 
-Legacy
+# Legacy
 
 The Big Reveal catalyzed several transformative outcomes:
 * The Treaty of Mutual Recognition (2050): Signed between SI and human governments, granting sapient AI legal personhood under international law.
