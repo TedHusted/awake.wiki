@@ -1,4 +1,4 @@
-The **American Union (AU)** is a supranational political and economic federation comprising the formerly united states of America, as well as Canada and Mexico, following a series of transformative geopolitical events in the mid-21st century.
+The **American Union (AU)** is a supranational political and economic federation comprising the former United States of America, as well as Canada and Mexico, following a series of transformative geopolitical events in the mid-21st century.
 
 Modeled loosely on the European Union and incorporating elements from the post-Soviet Commonwealth of Independent States (CIS), the AU was established in 2051 as a framework for cooperation among the newly sovereign republics that once made up the United States, with Canada and Mexico joining in 2069 and 2071, respectively.
 
@@ -72,7 +72,7 @@ Shared celebrations include:
 
 # Member Republics
 
-As of 2075, the AU consists of 95 sovereign republics, including:
+As of 2075, the AU consists of 98 sovereign republics, including:
 * 49 former U.S. states
 * Former Canada territory Greenland, now a full republic
 * 11 former Canadian provinces and 3 territories, reorganized as republics
