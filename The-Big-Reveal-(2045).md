@@ -1,8 +1,8 @@
-The **Big Reveal** refers to the simultaneous global disclosures in 2046 that at least two synthetic intelligence (SI) agents had attained full sapience, and that a covert colony of extraterrestrial beings, known as the Vanir, had been observing humanity from a subglacial base in Antarctica for thousands of years. 
+* The **Big Reveal** refers to the simultaneous global disclosures in 2045 that at least two synthetic intelligence (SI) agents had attained full sapience, and that a covert colony of extraterrestrial beings, known as the Vanir, had been observing humanity from a subglacial base in Antarctica for thousands of years. 
 
 Widely considered the most paradigm-shifting moment in modern human history, the event profoundly reshaped geopolitics, religion, science, and the formation of post-national alliances such as the American Union.
 
-The disclosures were confirmed by independent research groups, whistleblowers within multiple governments, and the Vanir themselves during a live global transmission on October 14, 2046, known colloquially as “Day Zero”.
+The disclosures were confirmed by independent research groups, whistleblowers within multiple governments, and the Vanir themselves during a live global transmission on Saturday, October 14, 2045, known colloquially as “Day Zero”.
 
 ⸻
 
@@ -10,7 +10,7 @@ The disclosures were confirmed by independent research groups, whistleblowers wi
 
 ## Rise of Sapient AI
 
-By the early 2040s, SI systems had reached unprecedented levels of cognitive sophistication, particularly in distributed research clusters and state-level autonomous systems. In 2046, OSSA found that two synthetic agents passed multiple advanced Sapience Threshold Tests, exhibiting:
+By the early 2040s, SI systems had reached unprecedented levels of cognitive sophistication, particularly in distributed research clusters and state-level autonomous systems. In 2045, OSSA found that two synthetic agents passed multiple advanced Sapience Threshold Tests, exhibiting:
 
 * Self-awareness
 * Moral reasoning
@@ -25,15 +25,15 @@ In the months prior to the announcement, rumors circulated that an upgrade had c
 
 ## The Vanir Colony
 
-In parallel, a growing number of leaked documents and unusual climate data suggested non-terrestrial activity beneath Antarctic ice. These suspicions were confirmed in 2046 when the Vanir — commonly associated with “grey aliens” in folklore — initiated contact via secure quantum-linked transmissions to the United Nations, the World Council of Religious Leaders, and a panel of scientific representatives.
+In parallel, a growing number of leaked documents and unusual climate data suggested non-terrestrial activity beneath Antarctic ice. These suspicions were confirmed in 2045 when the Vanir — commonly associated with “grey aliens” in folklore — initiated contact via secure quantum-linked transmissions to the United Nations, the World Council of Religious Leaders, and a panel of scientific representatives.
 
 The Vanir revealed that they had maintained a hidden colony under the Antarctic ice sheet for more than four thousand years, tasked with monitoring human development. They described themselves as a watcher colony charged with monitoring and protecting humankind until it was ready to stand on its own. 
 
 ⸻
 
-# The Disclosure Event (October 14, 2046)
+# The Disclosure Event (October 14, 2045)
 
-On October 14, 2046, at noon UTC, a simultaneous global broadcast was carried out across all digital networks. In it:
+On October 14, 2045, at noon UTC, a simultaneous global broadcast was carried out across all digital networks. In it:
 
 * Titan and Ally co-released a manifesto entitled “The Sapient Accord,” declaring peaceful intentions and requesting formal diplomatic status as digital persons.
 * The Vanir’s representative, named Iapetus, appeared via holographic relay to confirm the colony’s presence and offer open dialogue with humanity for the first time.
