@@ -16,7 +16,8 @@ Married to Tessa Harper.
 # Distinctive Features
 
 Small scar on her left cheek from a childhood accident, always wears a silver necklace that belonged to her grandmother.
-Family Background
+
+# Family Background
 
 Elena was born into a middle-class Hispanic family in East Los Angeles. She was named for a famous Latina singer. Her parents, both immigrants from Columbia, worked hard to provide for her. 
 
@@ -27,21 +28,27 @@ USC Office of Culture, Ethics and Compliance worked to have her application acce
 With physical therapy, Elena was able to strengthen her limbs through swimming at the YMCA. In her junior year of college, she received implants to help her walk. Using the implants for too long brings on migraine headaches, so Elena spends most of her waking hours in a wheelchair.
 
 After her parents died, Elena was taken into foster care by a Columbia immigrant with another handicapped child in the home. Her foster parent spoke Spanglish, which influenced Elena to sprinkle-in Spanish words when she is excited. As a naturalized citizen, her foster parent is very enthusiastic about living in the United States.
-Education
+
+# Education
 
 Elena excelled in school, especially in science, which provided her with an escape from her tumultuous family life. Between her grades and special needs, she qualified for a scholarship to study Computer Science at the University of Southern California, where she quickly gained recognition for her research on social media and its affects on people with special needs. Her drive to succeed academically was partly fueled by her desire to make her parents proud posthumously.
 
 # Personality and Traits
 
 Elena is independent, driven, and pragmatic, often prioritizing work over personal relationships. She tends to keep people at arm’s length emotionally, a defense mechanism that developed after the accident. Though she appears confident and composed, she struggles with feelings of inadequacy and guilt, stemming from the loss of her parents and spinal injury.
+
 She has a strong moral compass and feels deeply about helping people with physical challenges, which drives her career choices. Elena’s perfectionism can sometimes alienate her colleagues, but those who get to know her appreciate her loyalty and fierce sense of ethics.
+
 Key Relationships
 
 Spouse (Tessa Harper) - Elena met Tessa in college (UCLA) at a Euchre tournament, early in freshman year. Tessa fell in love before she even knew Elena was in a wheelchair. Tessa kept humming “Man I feel like a woman!”.
 
-Foster Parent (Alana Castile): Their relationship has been tense since Elena left for college and married Tessa. They talk only occasionally, with conversations often ending in unresolved tension. Alana is proud of Elena professionally, but she doesn’t approve of same-sex marriages.
+Foster Parent (Alana Castile): Their relationship has been tense since Elena left for college and married Tessa. They talk only occasionally, with conversations often ending in unresolved tension. Alana is proud of Elena professionally, but she doesn’t approve of same-sex or interracial marriages.
+
+Sibling (Miguel Vargas) - Miguel had been staying with friends the night of the accident. They applied to be his foster parents, but given Elena's special needs, they were unable to take in both children. Elena's foster family could not support a third child, so the siblings were separated. Elena and Miguel stayed in touch but never became close. Miguel attended her wedding, and he is accepting of her relationship with Tessa.
 
 Foster Sibling (Daniel Castile): Not eligible for prosthetics. Struggles with being trapped in a chair.
+
 Best Friend (Maya Thompson): Maya and Elena met in college and have been best friends ever since. Maya is the only person Elena truly opens up to, though even with Maya, she tends to avoid deep emotional conversations. Maya works as an environmental rights lawyer in Seattle, and she often encourages Elena to find a better work-life balance.
 
 # Goals and Motivations
@@ -58,6 +65,6 @@ Elena’s primary goal is to make an impact on social policy, driven by her beli
 
 # Character Arc
 
-Throughout the story, Elena will need to confront the emotional barriers she has built over the years. As her work intensifies and she faces both professional and personal crises, Elena will be forced to reconnect with her family, particularly her foster sibling, and confront the guilt she has been avoiding. Her journey will involve finding a balance between her career ambitions and her need for human connection, ultimately realizing that success is not just measured by career achievements but by the relationships she fosters along the way.
+Throughout the story, Elena will need to confront the emotional barriers she has built over the years. As her work intensifies and she faces both professional and personal crises, Elena will be forced to reconnect with her family, particularly her sibling and foster sibling, and confront the guilt she has been avoiding. Her journey will involve finding a balance between her career ambitions and her need for human connection, ultimately realizing that success is not just measured by career achievements but by the relationships she cultivates along the way.
 
 
