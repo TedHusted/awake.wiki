@@ -41,15 +41,17 @@ She has a strong moral compass and feels deeply about helping people with physic
 
 Key Relationships
 
-Spouse (Tessa Harper) - Elena met Tessa in college (UCLA) at a Euchre tournament, early in freshman year. Tessa fell in love before she even knew Elena was in a wheelchair. Tessa kept humming “Man I feel like a woman!”.
+Spouse (Tessa Harper) - Elena met Tessa in college (UCLA) at a Euchre tournament, early in her freshman year. Tessa fell in love before she even knew Elena was in a wheelchair. Tessa kept humming “Man I feel like a woman!”. Later, Tessa learned that Elena had dated her older sibling briefly and that they had attended the same high school three years apart.
 
 Foster Parent (Alana Castile): Their relationship has been tense since Elena left for college and married Tessa. They talk only occasionally, with conversations often ending in unresolved tension. Alana is proud of Elena professionally, but she doesn’t approve of same-sex or interracial marriages.
 
-Sibling (Miguel Vargas) - Miguel had been staying with friends the night of the accident. They applied to be his foster parents, but given Elena's special needs, they were unable to take in both children. Elena's foster family could not support a third child, so the siblings were separated. Elena and Miguel stayed in touch but never became close. Miguel attended her wedding, and he is accepting of her relationship with Tessa.
+Sibling (Miguel Vargas): Miguel had been staying with friends the night of the accident. They applied to be his foster parents, but given Elena's special needs, they were unable to take in both children. Elena's foster family could not support a third child, so the siblings were separated. Elena and Miguel stayed in touch but never became close. Miguel attended her wedding, and he is accepting of her relationship with Tessa.
 
 Foster Sibling (Daniel Castile): Not eligible for prosthetics. Struggles with being trapped in a chair.
 
 Best Friend (Maya Thompson): Maya and Elena met in college and have been best friends ever since. Maya is the only person Elena truly opens up to, though even with Maya, she tends to avoid deep emotional conversations. Maya works as an environmental rights lawyer in Seattle, and she often encourages Elena to find a better work-life balance.
+
+Sibling in Law (Noah Harper): Noah was Elena's date to the Senior Ball before the accident. The dance was their first real date. Noah visited Elena after the accident just before he enlisted in the Army. 
 
 # Goals and Motivations
 
