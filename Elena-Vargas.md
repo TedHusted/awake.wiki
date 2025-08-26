@@ -8,7 +8,7 @@ Married to Tessa Harper.
 * Current Location: Palo Alto, CA
 * Physical Description:
 * * Age: 36
-* * Height: 5’4” — Tessa is 5’8, Noah is 6’2”
+* * Height: 5’4” — Tessa (32) is 5’8, Noah (36) is 6’2”
 * * Hair: Dark brown, long, wavy
 * * Eyes: Brown
 * * Ethnicity: Hispanic, Columbian
@@ -41,7 +41,7 @@ She has a strong moral compass and feels deeply about helping people with physic
 
 Key Relationships
 
-Spouse (Tessa Harper) - Elena met Tessa in college (UCLA) at a Euchre tournament, early in her freshman year. Tessa fell in love before she even knew Elena was in a wheelchair. Tessa kept humming “Man I feel like a woman!”. Later, Tessa learned that Elena had dated her older sibling briefly and that they had attended the same high school three years apart.
+Spouse ([[Tessa Harper]]) - Elena met Tessa in college (UCLA) at a Euchre tournament, early in her freshman year. Tessa fell in love before she even knew Elena was in a wheelchair. Tessa kept humming “Man I feel like a woman!”. Later, Tessa learned that they had attended the same high school four years apart, and that Elena had briefly dated [[Noah Harper]], her older sibling.
 
 Foster Parent (Alana Castile): Their relationship has been tense since Elena left for college and married Tessa. They talk only occasionally, with conversations often ending in unresolved tension. Alana is proud of Elena professionally, but she doesn’t approve of same-sex or interracial marriages.
 
@@ -51,7 +51,7 @@ Foster Sibling (Daniel Castile): Not eligible for prosthetics. Struggles with be
 
 Best Friend (Maya Thompson): Maya and Elena met in college and have been best friends ever since. Maya is the only person Elena truly opens up to, though even with Maya, she tends to avoid deep emotional conversations. Maya works as an environmental rights lawyer in Seattle, and she often encourages Elena to find a better work-life balance.
 
-Sibling in Law (Noah Harper): Noah was Elena's date to the Senior Ball before the accident. The dance was their first real date. Noah visited Elena after the accident just before he enlisted in the Army. 
+Sibling in Law ([[Noah Harper]]): Noah was Elena's date to the Senior Ball before the accident. The dance was their first real date. Noah visited Elena after the accident just before he enlisted in the Army. 
 
 # Goals and Motivations
 
