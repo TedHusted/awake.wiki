@@ -12,7 +12,7 @@ Her sibling, Noah was more athletic, and tried-out for Olympic track and field e
 
 While studying game design and computer science in college, Tessa was drawn into the Pulse Social Media initiative along with Elena, and became employees 5 and 6 when the company launched after they all graduated.
 
-Her relationship with Elena began after they met at a Euchre tournament at USCLA, where they were both finalists. What started as a casual rivalry quickly deepened into a connection, with both women drawn to each other's passion, intelligence, and drive.
+Her relationship with Elena began after they met at a Euchre tournament at UC Berkley, where they were both finalists. What started as a casual rivalry quickly deepened into a connection, with both women drawn to each other's passion, intelligence, and drive.
 
 # Professional Role 
 
