@@ -10,12 +10,12 @@ Noah was athletic from a a young age, participating in baseball and lacrosse lea
 
 Noah took on a new goal at graduation by joining the army right out of high school, with the objective of becoming a Ranger. (I want to serve, and the Rangers is the toughest way to serve. “Rangers lead the way.”) He was made communications officer, and recommended to Ranger School halfway through an eight-year hitch. After school, Noah was recommended to special program for AI Architects. (Had to choose between combat and intelligence. — We have plenty of grunts, but a cognitive talent like yours is uncommon.)
 
-Noah agrees to another eight years (12 total), four of which are spent at UCLA in a mask track program with 23 other candidates and three instructors. From each.
+Noah agrees to another eight years (12 total), four of which are spent at UC Berkley in a mask track program with 23 other candidates and three instructors. From each.
 
 > School - All classes recorded. Tablets. SI teachers asst. Teacher leads SI presentation of days material. 
 > Teachers rotate. SI provides continuity. Teaching how to prompt AIA by example.
 
-When Noah returns to LA, he stays with Tessa and Elena sometimes, who just graduated and started Pulse, to get a break from the program’s dorms. (Nice, if you like concrete.) One time, Noah was in the guest room with a guy date of his own when Tessa brought Elena home from their own night out. Noah never saw the guy again, and Tessa married Elena after graduation. Noah’s roommate was in the Space Force.
+When Noah returns to LA, he stays with Tessa and Elena sometimes, who just graduated and started Pulse, to get a break from the program’s dorms. (Nice, if you like concrete.) Noah and Elena had dated briefly in High School, and he was happy that he fell in love with his sibling. 
 
 After graduation, Noah is assigned to a unit as the communication officer. Before missions, the team lead and CommOfficer work with SI to create the mission plan and present it to the officers.
 
