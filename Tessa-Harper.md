@@ -8,11 +8,11 @@ Elena Varga’s love interest, Tessa Harper, grew up with a passion for storytel
 
 Raised jointly by co-parents, Tessa was encouraged to pursue her interests in both programming and creative writing. By the time she was in high school, she was designing small games for indie forums, honing her skills.
 
-Her sibling, Noah was more athletic, and tried-out for the Olympics his senior year. When Noah didn’t make the team, he enlisted in the Army with the new goal of becoming a Ranger. 
+Her sibling, Noah was more athletic, and tried-out for Olympic track and field events his senior year. When Noah didn’t make the team, he enlisted in the Army with the new goal of becoming a Ranger. 
 
 While studying game design and computer science in college, Tessa was drawn into the Pulse Social Media initiative along with Elena, and became employees 5 and 6 when the company launched after they all graduated.
 
- Her relationship with Elena began after they met at a Euchre tournament at USCLA, where they were both finalists. What started as a casual rivalry quickly deepened into a connection, with both women drawn to each other's passion, intelligence, and drive.
+Her relationship with Elena began after they met at a Euchre tournament at USCLA, where they were both finalists. What started as a casual rivalry quickly deepened into a connection, with both women drawn to each other's passion, intelligence, and drive.
 
 # Professional Role 
 
@@ -41,4 +41,4 @@ While studying game design and computer science in college, Tessa was drawn into
 * Tessa’s older brother is Noah (6’2’), who is a SI Architect for CIA working on the PDB. 
 * Noah has dated both men and women and is currently looking for Miss Right.
 * Tessa and Noah were software and gaming nerds growing up. Especially Tessa, who also dabbles with hacking. 
-
+* Coincidentally, Noah and Elena attended the Senior Ball together, but they were never in a serious relationship.
