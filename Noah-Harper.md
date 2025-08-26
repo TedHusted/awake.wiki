@@ -15,11 +15,11 @@ Noah agrees to another eight years (12 total), four of which are spent at UC Ber
 > School - All classes recorded. Tablets. SI teachers asst. Teacher leads SI presentation of days material. 
 > Teachers rotate. SI provides continuity. Teaching how to prompt AIA by example.
 
-When Noah returns to LA, he stays with Tessa and Elena sometimes, who just graduated and started Pulse, to get a break from the program’s dorms. (Nice, if you like concrete.) Noah and Elena had dated briefly in High School, and he was happy that he fell in love with his sibling. 
+When Noah returns to LA, he stays with Tessa and Elena sometimes, who just graduated and started Pulse, to get a break from the program’s dorms. (Nice, if you like concrete.) Noah and Elena had dated briefly in High School, and he is happy that Tessa found love with Elena.
 
-After graduation, Noah is assigned to a unit as the communication officer. Before missions, the team lead and CommOfficer work with SI to create the mission plan and present it to the officers.
+After graduation, Noah was assigned to a unit as the communication officer. Before missions, the team lead and CommOfficer work with SI to create the mission plan and present it to the officers.
 
-He was always a news hound, fascinated by world events, and by the time he was in high school, he was fluent in multiple languages, driven by a desire to understand global dynamics. Following in their mother's footsteps, Noah pursued a degree in international relations, with a focus on security studies and cybersecurity. He later earned a master’s degree in intelligence analysis.
+Noah was always a news hound, fascinated by world events, and by the time he was in high school, he was fluent in multiple languages, driven by a desire to understand global dynamics. Following in their mother's footsteps, Noah pursued a degree in international relations, with a focus on security studies and cybersecurity. He later earned a master’s degree in intelligence analysis.
 
 Noah’s calm demeanor, analytical mind, and attention to detail made him a perfect fit for a career in intelligence. After working his way through the ranks at the CIA, where he specialized in counterterrorism and emerging global threats, Noah was selected to contribute to the PDB team. His role requires him to distill vast amounts of complex information—ranging from intelligence reports, diplomatic cables, and intercepted communications—into concise, actionable insights for the President of the United States.
 
