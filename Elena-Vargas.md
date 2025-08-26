@@ -23,7 +23,7 @@ Elena was born into a middle-class Hispanic family in East Los Angeles. She was 
 
 Her father worked as a mechanic, while her mother was a nurse at a local hospital. Though her parents had high hopes. Then, at 17, a car accident killed her parents and damaged her spine, leaving her in a wheelchair. They were en route to a college tour, the spring of her senior year.
 
-UC Berkley Office of Culture, Ethics and Compliance worked to have her application accepted and helped her navigate the campus in her wheelchair, and find an appropriate foster home.
+UC Berkley Office of Culture, Ethics and Compliance worked hard to have her application accepted. State funds were tight, but her social worker helped her find an appropriate foster home and navigate the campus in her wheelchair.
 
 With physical therapy, Elena was able to strengthen her limbs through swimming at the YMCA. In her junior year of college, she received implants to help her walk. Using the implants for too long brings on migraine headaches, so Elena spends most of her waking hours in a wheelchair.
 
@@ -45,7 +45,7 @@ Spouse ([[Tessa Harper]]) - Elena met Tessa in college (UCLA) at a Euchre tourna
 
 Foster Parent (Alana Castile): Their relationship has been tense since Elena left for college and married Tessa. They talk only occasionally, with conversations often ending in unresolved tension. Alana is proud of Elena professionally, but she doesn’t approve of same-sex or interracial marriages.
 
-Sibling (Miguel Vargas): Miguel had been staying with friends the night of the accident. They applied to be his foster parents, but given Elena's special needs, they were unable to take in both children. Elena's foster family could not support a third child, so the siblings were separated. Elena and Miguel stayed in touch but never became close. Miguel attended her wedding, and he is accepting of her relationship with Tessa.
+Sibling (Miguel Vargas): Miguel had been staying with a friend the night of the accident ("Do I have to go?"). His friend's parents applied to be Miguel's foster parents, but given Elena's special needs since the accident, they were unable to take in both children. When Elena was placed with Alana Castile, they could not support yet a third child, so the siblings were separated. Elena and Miguel stayed "LookBook close" but rarely visited each other, even over the holidays. Miguel did attend  her wedding, and he is accepting of her relationship with Tessa. Miguel (35) is a year younger than Elena and unattached.
 
 Foster Sibling (Daniel Castile): Not eligible for prosthetics. Struggles with being trapped in a chair.
 
