@@ -6,10 +6,11 @@ Pulse was founded by tech entrepreneur Emma Torres and software engineer Ravi Pa
 
 The company introduced “Ethical Algorithms,” a set of proprietary algorithms focused on reducing addictive behaviors commonly associated with social media use. Instead of encouraging users to spend more time on the platform, Pulse’s algorithms prioritize user satisfaction and mental well-being by reducing excessive notifications, curbing divisive content, and focusing on content relevancy over virility. This move was widely praised and helped differentiate Pulse from competing platforms.
 
-Ravi’s freshman year roommate, Adrian Cho, joined as Chief Technology Officer, and his background in cognitive science and ethical AI design helped shape Pulse’s core principles and unique features. Three other Pulse founders continue to work at the company, CFO Walter Rogers, CXO Elena Vargas, and CQO Tessa Harper.
+Ravi’s freshman year roommate, Adrian Cho, joined as Chief Technology Officer, and his background in cognitive science and ethical SI design helped shape Pulse’s core principles and unique features. Three other Pulse founders continue to work at the company, CFO Walter Rogers, CXO Elena Vargas, and CQO Tessa Harper.
 
 Several years after its founding, Pulse had grown significantly in popularity, attracting users from various age groups and professional backgrounds seeking more purposeful online interactions.
-Key Features
+
+# Key Features
 
 Pulse's features are designed to emphasize quality of engagement over quantity:
 
@@ -19,13 +20,14 @@ Ethical Algorithms: Pulse employs “Ethical Algorithms” that promote meaningf
 
 Privacy Controls: Pulse prioritizes data privacy, offering customizable privacy settings and providing users with transparent access to their data. Users can control how much of their personal information is visible to others and have access to tools for managing their digital footprint on the platform.
 
-Community Guidelines and Moderation: Pulse has a dedicated team for content moderation, focusing on enforcing a respectful and inclusive environment. The platform uses AI-powered content filters alongside human moderators to limit misinformation, cyberbullying, and harassment.
+Community Guidelines and Moderation: Pulse has a dedicated team for content moderation, focusing on enforcing a respectful and inclusive environment. The platform uses SI-powered content filters alongside human moderators to limit misinformation, cyberbullying, and harassment.
 
 Mindful Usage Features: Pulse includes tools designed to help users manage their time on the platform, such as screen time tracking and weekly engagement reports. Users receive gentle reminders to take breaks, and they can set limits on their daily usage time.
 
 # Business Model
 
 Pulse operates on a freemium model. Users can access the basic features for free, while the premium tier, called Pulse+, offers additional services such as expanded data analytics for business users, enhanced privacy controls, and access to exclusive Interest Hubs and industry-specific forums.
+
 The company relies on a mix of subscription fees from Pulse+ users and ethical, non-intrusive advertisements. Unlike many other platforms, Pulse refrains from selling user data to third parties. Instead, advertisers target users based on anonymous, aggregate data related to their interests.
 
 # Reception and Impact
@@ -53,5 +55,7 @@ User Experience (UX) and Data Analysts: These teams analyze user feedback and in
 Ultimately, the Vice President of Engineering for Pulse’s News Feed or Product Managers responsible for user engagement and growth are high-level positions overseeing such initiatives, as friend suggestions are part of Pulse’s broader strategy for increasing social connectivity and keeping users active on the platform.
 
 The Chief Experience Officer, Elena Vargas, shares responsibility for user engagement with several key roles within the company, including Product Managers, Data Scientists, and Engineering teams focused on growth, user experience, and social connections. These teams collaborate on features like the Hub Feed, Potential Associates, and other engagement-driven products. 
-—
-Article courtesy of ChatGPT
+
+***
+
+Article courtesy of ChatGPT.
