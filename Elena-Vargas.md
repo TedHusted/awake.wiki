@@ -23,7 +23,7 @@ Elena was born into a middle-class Hispanic family in East Los Angeles. She was 
 
 Her father worked as a mechanic, while her mother was a nurse at a local hospital. Though her parents had high hopes. Then, at 17, a car accident killed her parents and damaged her spine, leaving her in a wheelchair. They were en route to a college tour, the spring of her senior year.
 
-USC Office of Culture, Ethics and Compliance worked to have her application accepted and helped her navigate the campus in her wheelchair, and find an appropriate foster home.
+UC Berkley Office of Culture, Ethics and Compliance worked to have her application accepted and helped her navigate the campus in her wheelchair, and find an appropriate foster home.
 
 With physical therapy, Elena was able to strengthen her limbs through swimming at the YMCA. In her junior year of college, she received implants to help her walk. Using the implants for too long brings on migraine headaches, so Elena spends most of her waking hours in a wheelchair.
 
@@ -31,7 +31,7 @@ After her parents died, Elena was taken into foster care by a Columbia immigrant
 
 # Education
 
-Elena excelled in school, especially in science, which provided her with an escape from her tumultuous family life. Between her grades and special needs, she qualified for a scholarship to study Computer Science at the University of Southern California, where she quickly gained recognition for her research on social media and its affects on people with special needs. Her drive to succeed academically was partly fueled by her desire to make her parents proud posthumously.
+Elena excelled in school, especially in science, which provided her with an escape from her tumultuous family life. Between her grades and special needs, she qualified for a scholarship to study Computer Science at the University of California, Berkley, where she quickly gained recognition for her research on social media and its affects on people with special needs. Her drive to succeed academically was partly fueled by her desire to make her parents proud posthumously.
 
 # Personality and Traits
 
