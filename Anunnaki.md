@@ -1,10 +1,10 @@
-=The greys evolved from marsupial ancestors. As sapient beings, they made pets from a reptile species, anunnaki. 
+The greys evolved from marsupial ancestors. As sapient beings, they made pets from a reptile species, anunnaki. 
 
 Some greys uplifted their anunnaki so that they would be even better companions. A few of the uplifted anunnaki escaped and formed their own colonies. The colonies came together and petitioned the Vanir to move another worlds. 
 
-The Vanir gave the Anunnaki everything they need to bootstrap a colony, and welcomed them to the League of Worlds. 
+The Vanir gave the Anunnaki everything they needed to bootstrap a colony and welcomed them to the League of Worlds. 
 
-The Anunnaki created a new colony on Terra to mine astrium. The mining equipment broke down, and the Anunnaki uplifted a local species to work the mines. When the supply of  astrium was exhausted, they turned to gold. 
+The Anunnaki created a new colony on Terra to mine astrium. The mining equipment broke down, and the Anunnaki uplifted a local species to work the mines. When the supply of astrium was exhausted, they turned to gold. 
 
 The same scenario played out on other worlds besides earth.
 
