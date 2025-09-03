@@ -16,23 +16,25 @@ Her relationship with Elena began after they met at a Euchre tournament at UC Be
 
 # Professional Role 
 
-> A Chief Quality Officer (CQO) is a high-ranking executive who manages the quality and safety of products or services. Their responsibilities include: 
->
-> Quality management: Planning, administering, and monitoring quality management processes, regulatory requirements, and quality improvement 
->
-> Process redesign: Redesigning systems and processes to improve quality 
->
-> Best practices: Implementing evidence-based practices and industry best practices 
->
-> Staff management: Overseeing staff management and development to ensure quality, service, and cost-effectiveness objectives are met 
->
-> Technology: Promoting the use of technology to streamline operations, enhance communication, and optimize work processes 
->
-> Budget management: Managing the budget allocated for quality improvement initiatives 
->
-> Leadership and training: Leading a team of quality and safety professionals, and providing leadership and training in quality improvement methodologies 
->
-> CQOs are often members of the management team and report directly to the chief executive officer (CEO). 
+A Chief Quality Officer (CQO) is a high-ranking executive who manages the quality and safety of products or services. 
+
+Their responsibilities include:
+
+* Quality management: Planning, administering, and monitoring quality management processes, regulatory requirements, and quality improvement
+
+* Process redesign: Redesigning systems and processes to improve quality
+
+* Best practices: Implementing evidence-based practices and industry best practices
+
+* Staff management: Overseeing staff management and development to ensure quality, service, and cost-effectiveness objectives are met
+
+* Technology: Promoting the use of technology to streamline operations, enhance communication, and optimize work processes
+
+* Budget management: Managing the budget allocated for quality improvement initiatives
+
+* Leadership and training: Leading a team of quality and safety professionals, and providing leadership and training in quality improvement methodologies
+
+CQOs are often members of the management team and report directly to the chief executive officer (CEO).
 
 # Notes
 
