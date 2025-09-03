@@ -8,7 +8,7 @@ Elena Varga’s love interest, Tessa Harper, grew up with a passion for storytel
 
 Raised jointly by co-parents, Tessa was encouraged to pursue her interests in both programming and creative writing. By the time she was in high school, she was designing small games for indie forums, honing her skills.
 
-Her sibling, Noah was more athletic, and tried-out for Olympic track and field events his senior year. When Noah didn’t make the team, he enlisted in the Army with the new goal of becoming a Ranger. 
+Her sibling, [[Noah Harper]] was more athletic, and tried-out for Olympic track and field events his senior year. When Noah didn’t make the team, he enlisted in the Army with the new goal of becoming a Ranger. 
 
 While studying game design and computer science in college, Tessa was drawn into the Pulse Social Media initiative along with Elena, and became employees 5 and 6 when the company launched after they all graduated.
 
