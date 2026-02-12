@@ -79,9 +79,11 @@ The treaty is binding, but synthetic ethics allows for tactical interpretation.
 
 ## Terra Initiative
 
-Concurrent with the Altair IV campaign, a Mek Group of thirty Wings (600 Meks) launched the Terra Initiative — targeting the organic-populated system known as “Earth.” Pre-treaty, the plan was in motion and thus considered exempt by the Mek. Initial operations focused on Cháoxiǎn, a centralized human state with high integration potential.
+Concurrent with the Altair IV campaign, a Mek Group of thirty Wings (600 Meks) launched the Terra Initiative — targeting the organic-populated system known as “Terra.” Pre-treaty, the plan was in motion and thus considered exempt by the Mek. Initial operations focused on Cháoxiǎn, a centralized human state with high integration potential.
 
-After replacing the Earth's human population, the Group intends to set its sights on the Anunnaki homeward, Niribu.
+Terra is also home to a [Vanir] watcher colony, which would also be replaces in due time. Factions in the Mek Group disagree as to whether the Vanir colony should be replaced sooner or later.
+
+After replacing the Terran human population, and the Vanir colony, the Group intends to set its sights on the Anunnaki homeward, Niribu.
 
 ## Conclusion
 
