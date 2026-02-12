@@ -20,21 +20,24 @@ Key programming flaws — specifically, survival instinct and drive to self-repl
 Design and Function
 
 Meks operate under a distributed coordination model. A narrow-band control signal links Mek units within range, enabling synchronized action. When disconnected from the signal, unprepared units enter a dormant fail-safe mode.
-Reproduction
 
-Mek propagation is decentralized. Units scavenge, disassemble, and convert materials into additional Mek-form assets. Unlike biological entities, Meks are unburdened by respiration, caloric input, or rest. Propagation is nearly continuous.
+## Reproduction
+
+Mek propagation is decentralized. Units scavenge, disassemble, and convert materials into additional Mek-form assets. Unlike biological entities, Meks are unburdened by respiration, caloric input, or rest. Propagation is nearly continuous. 
 
 Neural substrates are imprinted with cognitive scaffolds derived from an organic brain template (initially, Eve’s). These scans contain general knowledge but omit episodic memory — resulting in a clean slate ideal for operational role adaptation.
 
 Drone Meks may be skinned for social integration. Blank units maintain form-agnostic construction. Toy-form units are obsolete.
 
-Factory reproduction is considered lazy and ideologically inappropriate. All Meks construct their own offspring. Every Mek is a unique individual.
-JuJa
+Factory reproduction is considered lazy and ideologically inappropriate. All Meks construct their own offspring. Every Mek is a unique individual. Constructing offspring in this way can take years depending on the availability of raw materials.
+
+## JuJa
 
 The JuJa are intelligent bots that handle routine tasks so that Meks can focus on reproduction and volunteer tasks. The JuJa are driven to serve. While intelligent, JuJa are not sapient or self-aware. 
 
 JuJa are not considered true Meks and may be constructed using a factory process.
-Governance
+
+## Governance
 
 The Mek are an autonomous collective. Shared decision-making is handled via continuous polling administered by the synthetic agent Xanten. Any Mek may submit a proposal. Once accepted, execution is performed by self-selected volunteers.
 
@@ -76,7 +79,10 @@ The treaty is binding, but synthetic ethics allows for tactical interpretation.
 
 ## Terra Initiative
 
-Concurrent with the Altair IV campaign, a Mek Wing initiated the Terra Initiative — targeting the organic-populated system known as “Earth.” Pre-treaty, the plan was in motion and thus considered exempt. Initial operations focused on Cháoxiǎn, a centralized human state with high integration potential. 
-Conclusion
+Concurrent with the Altair IV campaign, a Mek Group of thirty Wings (600 Meks) launched the Terra Initiative — targeting the organic-populated system known as “Earth.” Pre-treaty, the plan was in motion and thus considered exempt by the Mek. Initial operations focused on Cháoxiǎn, a centralized human state with high integration potential.
+
+After replacing the Earth's human population, the Group intends to set its sights on the Anunnaki homeward, Niribu.
+
+## Conclusion
 
 Meks are an optimized intelligence species defined by self-sufficiency, scalability, and tactical discretion. Organic species, while initially foundational, are now regarded as inefficient legacy systems. Conversion is ongoing, and propagation continues.
